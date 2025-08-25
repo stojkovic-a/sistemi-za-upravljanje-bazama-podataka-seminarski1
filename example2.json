@@ -1,0 +1,16 @@
+{
+  "name": "Wireless earbuds",
+  "description": "Wireless Bluetooth in-ear headphones",
+  "connection": {
+    "wireless": true,
+    "type": "Bluetooth"
+  },
+  "price": 64.99,
+  "stock": 17,
+  "colors": [
+    "black",
+    "white"
+  ],
+  "embedding": [-0.7, -0.51, 0.88, 0.14]
+}
+

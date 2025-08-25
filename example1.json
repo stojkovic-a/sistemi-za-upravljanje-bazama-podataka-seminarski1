@@ -1,0 +1,16 @@
+{
+  "name": "Noise-cancelling Bluetooth headphones",
+  "description": "Wireless Bluetooth headphones with noise-cancelling technology",
+  "connection": {
+    "wireless": true,
+    "type": "Bluetooth"
+  },
+  "price": 99.98,
+  "stock": 25,
+  "colors": [
+    "black",
+    "silver"
+  ],
+  "embedding": [0.87, -0.15, 0.55, 0.03]
+}
+
